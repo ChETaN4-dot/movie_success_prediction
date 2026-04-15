@@ -1,0 +1,12 @@
+Action
+Adventure
+Animation
+Biography
+Comedy
+Documentary
+Drama
+Horror
+Musical
+Romance
+Sci-Fi
+Thriller
